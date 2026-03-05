@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson — LearnFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-brand">Learn<span>Flow</span></div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Courses</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="lesson.html" class="active">Lesson</a></li>
+    </ul>
+    <div class="nav-user">
+      <div class="avatar">AK</div>
+    </div>
+  </nav>
+
+  <main class="lesson-main">
+    <div class="lesson-layout">
+
+      <div class="lesson-content">
+
+        <div class="breadcrumb">
+          <a href="../index.html">Courses</a> ›
+          <a href="#">Full-Stack Web Development</a> ›
+          <span>Module 3: React Fundamentals</span>
+        </div>
+
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/SqcY0GlETPk"
+            title="React Fundamentals - useState & useEffect"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write;
+                   encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="lesson-info">
+          <div class="lesson-meta">
+            <span class="lesson-tag">Module 3 · Lesson 4</span>
+            <span class="lesson-dur">⏱ 18 min</span>
+          </div>
+          <h2>React Hooks: useState &amp; useEffect</h2>
+          <p>In this lesson, you'll master React's two most essential hooks.
+             We'll build real interactive components and understand
+             the component lifecycle.</p>
+          <div class="lesson-actions">
+            <button class="btn-primary"
+                    id="markDoneBtn"
+                    onclick="toggleDone()">
+              ✓ Mark as Complete
+            </button>
+            <button class="btn-ghost" onclick="prevLesson()">← Previous</button>
+            <button class="btn-ghost" onclick="nextLesson()">Next →</button>
+          </div>
+        </div>
+
+        <div class="lesson-tabs">
+          <button class="tab-btn active"
+                  onclick="switchTab('notes', this)">Notes</button>
+          <button class="tab-btn"
+                  onclick="switchTab('resources', this)">Resources</button>
+          <button class="tab-btn"
+                  onclick="switchTab('discussion', this)">Discussion</button>
+        </div>
+
+        <div id="tab-notes" class="tab-content active">
+          <h4>Key Concepts</h4>
+          <ul class="notes-list">
+            <li><strong>useState</strong> — Adds local state to a function
+                component. Returns current state + updater function.</li>
+            <li><strong>useEffect</strong> — Runs side effects after render.
+                Replaces componentDidMount and componentDidUpdate.</li>
+            <li><strong>Dependency Array</strong> — Controls when the effect
+                re-runs. Empty array = run once on mount only.</li>
+            <li><strong>Cleanup Function</strong> — Return a function from
+                useEffect to clean up subscriptions or timers.</li>
+          </ul>
+
+        </div>
+        <div id="tab-resources" class="tab-content">
+          <h4>Resources</h4>
+          <ul class="resource-list">
+            <li>📄 <a href="#">React Hooks Official Docs</a></li>
+            <li>📄 <a href="#">Hooks at a Glance — Cheatsheet PDF</a></li>
+            <li>💻 <a href="#">GitHub Starter Code</a></li>
+          </ul>
+        </div>
+
+        <div id="tab-discussion" class="tab-content">
+          <h4>Discussion (12 comments)</h4>
+          <div class="comment-box">
+            <textarea
+              placeholder="Ask a question or share an insight...">
+            </textarea>
+            <button class="btn-primary"
+                    style="width:auto; padding:.5rem 1.2rem">
+              Post
+            </button>
+          </div>
+          <div class="comments" id="commentsSection">
+          </div>
+        </div>
+
+      </div>
+      <aside class="lesson-sidebar">
+        <div class="sidebar-title">Course Curriculum</div>
+        <div class="curriculum" id="curriculum">
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">Learn<span>Flow</span></div>
+    <p>© 2026 LearnFlow · CODTECH Internship Project</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/lesson.js"></script>
+</body>
+</html>

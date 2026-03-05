@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — LearnFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-brand">Learn<span>Flow</span></div>
+    <ul class="nav-links">
+      <li><a href="../index.html">Courses</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="lesson.html">Lesson</a></li>
+    </ul>
+    <div class="nav-user">
+      <div class="avatar">AK</div>
+    </div>
+  </nav>
+
+  <main class="dashboard-main">
+    <div class="container">
+
+      <div class="dash-header">
+        <div>
+          <h1>Welcome back, <em>Arjun</em> 👋</h1>
+          <p class="dash-sub">You're on a 12-day streak. Keep it up!</p>
+        </div>
+        <div class="dash-date">Monday, March 02, 2026</div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card" style="--accent:#E8441A">
+          <div class="stat-icon">📚</div>
+          <div class="stat-value">6</div>
+          <div class="stat-label">Enrolled Courses</div>
+        </div>
+        <div class="stat-card" style="--accent:#2563EB">
+          <div class="stat-icon">✅</div>
+          <div class="stat-value">2</div>
+          <div class="stat-label">Completed</div>
+        </div>
+        <div class="stat-card" style="--accent:#16A34A">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-value">4</div>
+          <div class="stat-label">Certificates</div>
+        </div>
+        <div class="stat-card" style="--accent:#D97706">
+          <div class="stat-icon">⚡</div>
+          <div class="stat-value">12</div>
+          <div class="stat-label">Day Streak</div>
+        </div>
+      </div>
+
+      <div class="dash-two-col">
+        <div class="dash-panel">
+          <h3>In Progress</h3>
+          <div class="progress-courses" id="progressCourses">
+          </div>
+        </div>
+
+        <div class="dash-panel">
+          <h3>Weekly Activity</h3>
+          <div class="activity-chart" id="activityChart">
+          </div>
+          <div class="activity-labels">
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+            <span>Sun</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="dash-panel wide">
+        <h3>Recently Accessed</h3>
+        <div class="recent-list" id="recentList">
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">Learn<span>Flow</span></div>
+    <p>© 2026 LearnFlow · CODTECH Internship Project</p>
+  </footer>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/dashboard.js"></script>
+</body>
+</html>

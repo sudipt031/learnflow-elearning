@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LearnFlow — E-Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-brand">Learn<span>Flow</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Courses</a></li>
+      <li><a href="pages/dashboard.html">Dashboard</a></li>
+      <li><a href="pages/lesson.html">Lesson</a></li>
+    </ul>
+    <div class="nav-user">
+      <div class="avatar">AK</div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-text">
+      <span class="hero-tag">CODTECH Internship Project</span>
+      <h1>Master Skills<br /><em>That Matter</em></h1>
+      <p>Explore expert-led courses, track your progress,
+         and level up your career — all in one place.</p>
+      <a href="#courses" class="btn-primary">Browse Courses ↓</a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card floating">
+        <div class="hc-icon">🎯</div>
+        <div>
+          <div class="hc-title">Progress Tracker</div>
+          <div class="progress-bar">
+            <div class="progress-fill" style="width:72%"></div>
+          </div>
+          <div class="hc-sub">72% Complete</div>
+        </div>
+      </div>
+      <div class="hero-card floating delay-1">
+        <div class="hc-icon">🏆</div>
+        <div>
+          <div class="hc-title">Certificates Earned</div>
+          <div class="hc-big">4</div>
+        </div>
+      </div>
+      <div class="hero-card floating delay-2">
+        <div class="hc-icon">⚡</div>
+        <div>
+          <div class="hc-title">Streak</div>
+          <div class="hc-big">12 days</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="categories">
+    <div class="container">
+      <div class="section-label">EXPLORE BY CATEGORY</div>
+      <div class="cat-grid">
+        <button class="cat-chip active"
+                onclick="filterCourses('all')">All</button>
+        <button class="cat-chip"
+                onclick="filterCourses('web')">Web Dev</button>
+        <button class="cat-chip"
+                onclick="filterCourses('data')">Data Science</button>
+        <button class="cat-chip"
+                onclick="filterCourses('design')">Design</button>
+        <button class="cat-chip"
+                onclick="filterCourses('mobile')">Mobile</button>
+        <button class="cat-chip"
+                onclick="filterCourses('ai')">AI / ML</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="courses-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Available Courses</h2>
+        <div class="search-box">
+          <input
+            type="text"
+            placeholder="Search courses..."
+            id="searchInput"
+            oninput="searchCourses(this.value)"
+          />
+          <span>🔍</span>
+        </div>
+      </div>
+      <div class="course-grid" id="courseGrid">
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-brand">Learn<span>Flow</span></div>
+    <p>© 2026 LearnFlow · CODTECH Internship Project</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
